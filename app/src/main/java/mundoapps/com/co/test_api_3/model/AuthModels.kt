@@ -34,3 +34,11 @@ class AuthException : Exception("Sesión expirada. Inicia sesión de nuevo.")
 //
 //    // Iconos extendidos (Warning, Refresh, Delete, Edit, etc.)
 //    implementation("androidx.compose.material:material-icons-extended:1.6.8")
+//
+//android {
+//    namespace = "mundoapps.com.co.test_api_3"
+//    compileSdk {
+//        version = release(37){
+//            minorApiLevel = 2
+//        }
+//    }
